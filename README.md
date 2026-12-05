@@ -1,3 +1,7 @@
+> **Maintenance ended · 5 December 2026**
+>
+> This design system was developed for Botbench. Its source, releases and documentation remain available as a reference, but no further maintenance is planned. The published status and browser-support notes describe the last tested versions.
+
 # Design system
 
 A design system for apps whose interfaces are largely written by AI coding agents. It gives the agent a closed vocabulary of design tokens and components, and a checker that fails a frontend which steps outside that vocabulary. Screens come out consistent with each other and without the generic AI-generated look, and you can change the look of every app that uses it in one place.
